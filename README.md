@@ -15,7 +15,8 @@ A fast, free and fully customizable replacement for File Explorer on Windows 10 
 - Quick view (Space) and an image viewer, including HEIC and AVIF
 - Archives open like folders; files are extracted only when you drop them
 - Build every right-click menu yourself by drag and drop, with your own apps and commands
-- Folder views: turn a folder into a page of project cards with logos, stats and an "Open in browser" button
+- Phones and cameras: browse, copy and move files to and from your phone
+- Folder views: project cards with logos and an "Open in browser" button, a big picture-and-video viewer with thumbnails, a document tree with preview, or game tiles
 - Asks Windows for permission instead of "Access denied", and has its own folder and file picker
 - Instant search across the whole drive
 - Follows your Windows theme and accent color, in 9 languages
