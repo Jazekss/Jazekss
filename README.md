@@ -26,6 +26,19 @@ A fast, free and fully customizable replacement for File Explorer on Windows 10 
 
 [![Download](https://img.shields.io/github/v/release/Jazekss/WinXplorer?label=Download&style=for-the-badge&color=0a84ff)](https://github.com/Jazekss/WinXplorer/releases/latest)
 
+### <img src="https://raw.githubusercontent.com/Jazekss/NotePlus/main/src/logo.svg" width="22" alt=""> [Note+](https://github.com/Jazekss/NotePlus)
+A small, fast, offline notebook for project notes on Windows: the feel of Notepad++ with a card dashboard of all your projects.
+
+- Every project is a card with a logo, color and category; tabs and line numbers inside each note
+- Code and command blocks with a copy button; copied text stays marked so you don't copy it twice
+- Tables you can resize by dragging, images you can paste and resize
+- Import `.txt` and `.md` files by dropping them on the window, export to Markdown or plain text
+- Ctrl+D duplicates a line, Ctrl+Shift+↑/↓ moves it; copied lists keep their numbering in chats
+- Autosave, automatic backups, no account, no cloud, no tracking
+- Tells you once when a new version is out; Latvian, English and Russian
+
+[![Download](https://img.shields.io/github/v/release/Jazekss/NotePlus?label=Download&style=for-the-badge&color=8b6cd1)](https://github.com/Jazekss/NotePlus/releases/latest)
+
 ### 💾 [Data&Files Magic](https://github.com/Jazekss/DataFilesMagic)
 Shows where your disk space went.
 
