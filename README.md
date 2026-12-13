@@ -61,6 +61,19 @@ A fast, private file manager for Android, with a Windows companion app for movin
 
 [![Download](https://img.shields.io/github/v/release/Jazekss/Nova-FileManager?label=Download&style=for-the-badge&color=3d5afe)](https://github.com/Jazekss/Nova-FileManager/releases/latest)
 
+### <img src="https://raw.githubusercontent.com/Jazekss/Brauzer/main/_materials/Brauzer.svg" width="22" alt=""> [Brauzer](https://github.com/Jazekss/Brauzer)
+A small, private Android browser that does a little more than it shows. No account, no cloud, no tracking, and the APK is under 1 MB.
+
+- Tabs with previews, colour groups and drag & drop; swipe sideways for back and forward
+- Built-in ad and tracker blocker, element hider, pop-up closer and automatic cookie-banner rejection
+- Reader mode with "Read it to me" and Read later, also offline
+- Page watchers tell you when a price or a list on any page changes
+- Media and HLS downloader that saves MP4
+- Lean and text-only modes for slow internet, data usage per site and a monthly mobile-data limit
+- Extensions, an update check, and 9 languages
+
+[![Download](https://img.shields.io/github/v/release/Jazekss/Brauzer?label=Download&style=for-the-badge&color=0f9d8a)](https://github.com/Jazekss/Brauzer/releases/latest)
+
 ### 🛡️ [URLguard](https://github.com/Jazekss/URLguard)
 A free browser extension that warns you when a link only pretends to be your bank, e-health, the tax office, the post or another trusted brand.
 
