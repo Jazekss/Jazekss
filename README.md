@@ -34,6 +34,7 @@ A small, fast, offline notebook for project notes on Windows: the feel of Notepa
 - Tables you can resize by dragging, images you can paste and resize
 - Import `.txt` and `.md` files by dropping them on the window, export to Markdown or plain text
 - Ctrl+D duplicates a line, Ctrl+Shift+↑/↓ moves it; copied lists keep their numbering in chats
+- Receives text, links and images sent from the Brauzer browser (phone or PC) into a "Brauzer" note
 - Autosave, automatic backups, no account, no cloud, no tracking
 - Tells you once when a new version is out; Latvian, English and Russian
 
