@@ -65,14 +65,14 @@ A fast, private file manager for Android, with a Windows companion app for movin
 ### <img src="https://raw.githubusercontent.com/Jazekss/Brauzer/main/_materials/Brauzer.svg" width="22" alt=""> [Brauzer](https://github.com/Jazekss/Brauzer)
 A small, private browser for Android and Windows that does a little more than it shows. No account, no tracking; the Android APK is under 1 MB and the Windows app comes with an installer (or as a single portable .exe).
 
-- Tabs with previews, colour groups and drag & drop; bookmarks bar with folder icons (own SVG or simpleicons.org)
+- Tabs with previews, colour groups and drag & drop; bookmarks bar with overflow menu, drag to reorder and custom icons for folders and bookmarks (own SVG or simpleicons.org)
 - End-to-end encrypted sync of bookmarks, passwords and open tabs between phone and PC, paired with a QR code
 - Built-in ad and tracker blocker, element hider, pop-up closer and automatic cookie-banner rejection
-- Video download: YouTube in any quality straight into one MP4 on Windows, media and HLS files directly, other sites through download services
+- Video download: on Windows a YouTube button next to Like/Dislike – any quality into one MP4, or MP3 for music; media and HLS files directly, other sites through download services
 - URLguard built in on Windows: warns about scam links and fake login pages
 - Reader mode with "Read it to me" and Read later, page watchers for prices and lists
 - Lean and text-only modes for slow internet, data usage per site and a monthly mobile-data limit
-- Extensions, a quiet update notice, and 10 languages including Ukrainian
+- [Extension store](https://jkdizains.lv/apps/brauzer/extensions/) with one-click install (JSON viewer, color picker, font inspector, page storage editor, form filler), a quiet update notice, and 10 languages including Ukrainian
 
 [![Download](https://img.shields.io/github/v/release/Jazekss/Brauzer?label=Download&style=for-the-badge&color=0f9d8a)](https://github.com/Jazekss/Brauzer/releases/latest)
 
