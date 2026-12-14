@@ -63,7 +63,7 @@ A fast, private file manager for Android, with a Windows companion app for movin
 [![Download](https://img.shields.io/github/v/release/Jazekss/Nova-FileManager?label=Download&style=for-the-badge&color=3d5afe)](https://github.com/Jazekss/Nova-FileManager/releases/latest)
 
 ### <img src="https://raw.githubusercontent.com/Jazekss/Brauzer/main/_materials/Brauzer.svg" width="22" alt=""> [Brauzer](https://github.com/Jazekss/Brauzer)
-A small, private browser for Android and Windows that does a little more than it shows. No account, no tracking; the Android APK is under 1 MB and the Windows app is a single portable .exe.
+A small, private browser for Android and Windows that does a little more than it shows. No account, no tracking; the Android APK is under 1 MB and the Windows app comes with an installer (or as a single portable .exe).
 
 - Tabs with previews, colour groups and drag & drop; bookmarks bar with folder icons (own SVG or simpleicons.org)
 - End-to-end encrypted sync of bookmarks, passwords and open tabs between phone and PC, paired with a QR code
