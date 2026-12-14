@@ -68,7 +68,8 @@ A small, private browser for Android and Windows that does a little more than it
 - Tabs with previews, colour groups and drag & drop; bookmarks bar with folder icons (own SVG or simpleicons.org)
 - End-to-end encrypted sync of bookmarks, passwords and open tabs between phone and PC, paired with a QR code
 - Built-in ad and tracker blocker, element hider, pop-up closer and automatic cookie-banner rejection
-- Video download: media and HLS files directly, YouTube and other sites through cobalt.tools
+- Video download: YouTube in any quality straight into one MP4 on Windows, media and HLS files directly, other sites through download services
+- URLguard built in on Windows: warns about scam links and fake login pages
 - Reader mode with "Read it to me" and Read later, page watchers for prices and lists
 - Lean and text-only modes for slow internet, data usage per site and a monthly mobile-data limit
 - Extensions, an update check, and 9 languages
