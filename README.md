@@ -72,7 +72,7 @@ A small, private browser for Android and Windows that does a little more than it
 - URLguard built in on Windows: warns about scam links and fake login pages
 - Reader mode with "Read it to me" and Read later, page watchers for prices and lists
 - Lean and text-only modes for slow internet, data usage per site and a monthly mobile-data limit
-- [Extension store](https://jkdizains.lv/apps/brauzer/extensions/) with one-click install (JSON viewer, color picker, font inspector, page storage editor, form filler); downloaded .zip/.crx extensions can be added with a clear confirmation, a softly glowing update button, and 10 languages including Ukrainian
+- [Extension store](https://jkdizains.lv/apps/brauzer/extensions/) with one-click install (JSON viewer, color picker, font inspector, page storage editor, form filler); downloaded .zip/.crx extensions can be added with a clear confirmation, simple one-colour extension icons (colourful ones optional), a softly glowing update button, and 10 languages including Ukrainian
 
 [![Download](https://img.shields.io/github/v/release/Jazekss/Brauzer?label=Download&style=for-the-badge&color=0f9d8a)](https://github.com/Jazekss/Brauzer/releases/latest)
 
