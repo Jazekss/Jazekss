@@ -29,11 +29,12 @@ A fast, free and fully customizable replacement for File Explorer on Windows 10 
 ### <img src="https://raw.githubusercontent.com/Jazekss/NotePlus/main/src/logo.svg" width="22" alt=""> [Note+](https://github.com/Jazekss/NotePlus)
 A small, fast, offline notebook for project notes on Windows: the feel of Notepad++ with a card dashboard of all your projects.
 
-- Every project is a card with a logo, color and category; tabs and line numbers inside each note
+- Two modes: a simple tabbed notepad, or project cards with a logo, color and category; tabs and line numbers inside each note
 - Code and command blocks with a copy button; copied text stays marked so you don't copy it twice
-- Tables you can resize by dragging, images you can paste and resize
+- Tables you can resize by dragging; images you can paste and resize, with text flowing beside them
 - Import `.txt` and `.md` files by dropping them on the window, export to Markdown or plain text
 - Ctrl+D duplicates a line, Ctrl+Shift+↑/↓ moves it; copied lists keep their numbering in chats
+- Copy as text only, or copy with images to paste into chats, e-mail or Word
 - Receives text, links and images sent from the Brauzer browser (phone or PC) into a "Brauzer" note
 - Autosave, automatic backups, no account, no cloud, no tracking
 - Tells you once when a new version is out; Latvian, English and Russian
