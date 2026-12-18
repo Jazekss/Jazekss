@@ -74,7 +74,7 @@ A small, private browser for Android and Windows that does a little more than it
 - Lean and text-only modes for slow internet, data usage per site and a monthly mobile-data limit
 - [Extension store](https://jkdizains.lv/apps/brauzer/extensions/) with one-click install (JSON & code formatter, color picker with eyedropper, font inspector, page storage editor, form filler for 10 countries, page designer with your own CSS/JS per site); downloaded .zip/.crx extensions can be added with a clear confirmation, simple one-colour extension icons (colourful ones optional), a softly glowing update button, and 10 languages including Ukrainian
 - Screen sizes view (phone, tablet, laptop, monitor – or side by side) and six light/dark layout themes that feel familiar if you come from another browser
-- Quick links on the new tab and import of bookmarks, history, passwords and quick links from Chrome, Brave, Edge, Opera and Firefox right at setup; hold-to-delete buttons instead of confirmations; extensions from the Chrome Web Store; download progress right under the menu button
+- Quick links on the new tab and import of bookmarks, history, passwords and quick links from Chrome, Brave, Edge, Opera and Firefox right at setup; hold-to-delete buttons instead of confirmations; extensions from the Chrome Web Store; download progress right under the menu button; light on older PCs (YouTube in H.264 that the graphics card decodes)
 
 [![Download](https://img.shields.io/github/v/release/Jazekss/Brauzer?label=Download&style=for-the-badge&color=0f9d8a)](https://github.com/Jazekss/Brauzer/releases/latest)
 
