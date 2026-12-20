@@ -13,13 +13,13 @@ A fast, free and fully customizable replacement for File Explorer on Windows 10 
 
 - Tabs, split view and a breadcrumb address bar
 - Quick view (Space) and an image viewer, including HEIC and AVIF
-- Archives open like folders; files are extracted only when you drop them
+- Archives open like folders; files are extracted only when you drop them, and locked archives ask for their password
 - Build every right-click menu yourself by drag and drop, with your own apps and commands
 - Phones and cameras: browse, copy and move files to and from your phone
 - Folder views: project cards with logos and an "Open in browser" button, a big picture-and-video viewer with full screen, a document tree that shows Word, Excel and PowerPoint without Office, or glowing game tiles
 - Videos remember where you left off and get a tick when watched
 - "Show in folder" from your browser opens the folder and selects the file
-- Tells you once when a new version is out, then just a quiet update button
+- Tells you once when a new version is out, then just a quiet update button; after an update every open window comes back with its tabs
 - Asks Windows for permission instead of "Access denied", and has its own folder and file picker
 - Instant search across the whole drive
 - Follows your Windows theme and accent color, in 9 languages
