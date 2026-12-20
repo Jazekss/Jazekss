@@ -69,7 +69,7 @@ A small, private browser for Android and Windows that does a little more than it
 
 - Tabs with previews, colour groups and drag & drop; bookmarks bar with overflow menu, drag to reorder and custom icons for folders and bookmarks (own SVG or simpleicons.org)
 - End-to-end encrypted sync of bookmarks, passwords, open tabs and history (with a device filter) between phone and PC, paired with a QR code; saved passwords are offered across the same site (www., m.)
-- Built-in ad and tracker blocker, element hider, pop-up closer and optional cookie-banner rejection
+- Built-in ad and tracker blocker, element hider, pop-up closer and a cookie-notice closer that rejects (or accepts when there is no choice) – age checks are never touched
 - Video download: on Windows a YouTube button next to Like/Dislike – any quality into one MP4, or MP3 for music; media and HLS files directly, other sites through download services
 - URLguard built in on Windows: warns about scam links and fake login pages
 - Reader mode that finds the article on most news sites, with "Read it to me" in the article's own language (online voice where Windows has none), Read later and page watchers for prices and lists
