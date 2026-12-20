@@ -27,7 +27,7 @@ A fast, free and fully customizable replacement for File Explorer on Windows 10 
 [![Download](https://img.shields.io/github/v/release/Jazekss/WinXplorer?label=Download&style=for-the-badge&color=0a84ff)](https://github.com/Jazekss/WinXplorer/releases/latest)
 
 ### <img src="https://raw.githubusercontent.com/Jazekss/NotePlus/main/src/logo.svg" width="22" alt=""> [Note+](https://github.com/Jazekss/NotePlus)
-A small, fast, offline notebook for project notes on Windows: the feel of Notepad++ with a card dashboard of all your projects.
+A small, fast, offline notebook for project notes on Windows and Android: the feel of Notepad++ with a card dashboard of all your projects.
 
 - Two modes: a simple tabbed notepad, or project cards with a logo, color and category; tabs and line numbers inside each note
 - Code and command blocks with a copy button; copied text stays marked so you don't copy it twice
@@ -36,6 +36,7 @@ A small, fast, offline notebook for project notes on Windows: the feel of Notepa
 - Ctrl+D duplicates a line, Ctrl+Shift+↑/↓ moves it; copied lists keep their numbering in chats
 - Copy as text only, or copy with images to paste into chats, e-mail or Word
 - Receives text, links and images sent from the Brauzer browser (phone or PC) into a "Brauzer" note
+- Android app with PC ⇄ phone sync over Wi-Fi: scan a QR code, confirm the number, choose both ways, phone → PC or PC → phone; sent text stays marked so nothing is sent twice
 - Autosave, automatic backups, no account, no cloud, no tracking
 - Tells you once when a new version is out; Latvian, English and Russian
 
