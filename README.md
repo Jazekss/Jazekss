@@ -72,6 +72,7 @@ A small, private browser for Android and Windows that does a little more than it
 - Built-in ad and tracker blocker, element hider, pop-up closer and a cookie-notice closer that rejects (or accepts when there is no choice) – age checks are never touched
 - Video download: on Windows a YouTube button next to Like/Dislike – any quality into one MP4, or MP3 for music; media and HLS files directly, other sites through download services
 - URLguard built in on Windows: warns about scam links and fake login pages
+- Translator: translate the whole page or selected text; per-site controls in the address bar for the ad blocker and cookie notices
 - Reader mode that finds the article on most news sites, with "Read it to me" in the article's own language (online voice where Windows has none), Read later and page watchers for prices and lists
 - Lean and text-only modes for slow internet, data usage per site and a monthly mobile-data limit
 - [Extension store](https://jkdizains.lv/apps/brauzer/extensions/) with one-click install (JSON & code formatter, color picker with eyedropper, font inspector, page storage editor, form filler for 10 countries, page designer with your own CSS/JS per site); downloaded .zip/.crx extensions can be added with a clear confirmation, simple one-colour extension icons (colourful ones optional), a softly glowing update button, and 10 languages including Ukrainian
