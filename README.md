@@ -13,7 +13,7 @@ A fast, free and fully customizable replacement for File Explorer on Windows 10 
 
 - Tabs, split view and a breadcrumb address bar; inside a project the tab shows the project's logo
 - Quick view (Space) and an image viewer, including HEIC and AVIF
-- Archives open like folders; files are extracted only when you drop them, and locked archives ask for their password
+- Archives open like folders; files are extracted only when you drop them, locked archives ask for their password (a wrong one is said at once, "don't ask again while open" optional, eye to see what you type)
 - Build every right-click menu yourself by drag and drop, with your own apps and commands
 - Phones and cameras: browse, copy and move files to and from your phone
 - Folder views: project cards with logos and an "Open in browser" button, a big picture-and-video viewer with full screen, a document tree that shows Word, Excel and PowerPoint without Office, or glowing game tiles
