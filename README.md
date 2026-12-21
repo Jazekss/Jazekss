@@ -73,6 +73,9 @@ A small, private browser for Android and Windows that does a little more than it
 - Built-in ad and tracker blocker, element hider, pop-up closer and a cookie-notice closer that rejects (or accepts when there is no choice) – age checks are never touched
 - Video download: on Windows a YouTube button next to Like/Dislike – any quality into one MP4, or MP3 for music; media and HLS files directly, other sites through download services
 - URLguard built in on Windows: warns about scam links and fake login pages
+- Stream to TV on Windows (Google TV / Chromecast): videos from the page or files from the PC go through Brauzer with the page's cookies, so they play where normal casting stutters; remote with pause, seek and volume
+- Sound and video per tab: volume up to 600 % without distortion, equalizer and cinema mode; clean links without tracking parameters and dark mode for any page
+- File tools: checksums and a one-click metadata cleaner for photos (GPS, camera) and Office files (author, company)
 - Translator: translate the whole page or selected text; per-site controls in the address bar for the ad blocker and cookie notices, and a compact list of all sites
 - Updates install right in the app on Android, no APK hunting in the notifications
 - Reader mode that finds the article on most news sites, with "Read it to me" in the article's own language (online voice where Windows has none), Read later and page watchers for prices and lists
