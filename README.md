@@ -11,7 +11,7 @@ I look at software the way any ordinary user does. I'm not a company building pr
 ### 📁 [WinXplorer](https://github.com/Jazekss/WinXplorer)
 A fast, free and fully customizable replacement for File Explorer on Windows 10 and 11.
 
-- Tabs, split view and a breadcrumb address bar
+- Tabs, split view and a breadcrumb address bar; inside a project the tab shows the project's logo
 - Quick view (Space) and an image viewer, including HEIC and AVIF
 - Archives open like folders; files are extracted only when you drop them, and locked archives ask for their password
 - Build every right-click menu yourself by drag and drop, with your own apps and commands
