@@ -84,7 +84,7 @@ A small, private browser for Android and Windows that does a little more than it
 - Screen sizes view (phone, tablet, laptop, monitor – or side by side) and six light/dark layout themes that feel familiar if you come from another browser
 - Quick links on the new tab and import of bookmarks, history, passwords and quick links from Chrome, Brave, Edge, Opera and Firefox right at setup; hold-to-delete buttons instead of confirmations; extensions from the Chrome Web Store; download progress right under the menu button; light on older PCs (YouTube in H.264 that the graphics card decodes)
 
-[![Download](https://img.shields.io/github/v/release/Jazekss/Brauzer?label=Download&style=for-the-badge&color=0f9d8a)](https://github.com/Jazekss/Brauzer/releases/latest)
+[![Download](https://img.shields.io/github/v/release/Jazekss/Brauzer?label=Download&style=for-the-badge&color=0f9d8a)](https://github.com/Jazekss/Brauzer/releases/latest) [![Extensions](https://img.shields.io/badge/Extension-Store-6e40c9?style=for-the-badge)](https://jkdizains.lv/apps/brauzer/extensions/)
 
 ### 🛡️ [URLguard](https://github.com/Jazekss/URLguard)
 A free browser extension that warns you when a link only pretends to be your bank, e-health, the tax office, the post or another trusted brand.
