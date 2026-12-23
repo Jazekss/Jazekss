@@ -33,6 +33,8 @@ A small, fast, offline notebook for project notes on Windows and Android: the fe
 - Two modes: a simple tabbed notepad, or project cards with a logo, color and category; tabs and line numbers inside each note
 - Code and command blocks with a copy button; copied text stays marked so you don't copy it twice
 - Tables you can resize by dragging; pasted images sit in a side strip as numbered thumbnails tied to their line or list item – copy all or just the selected ones into a chat at once
+- Files sent from WinXplorer open as tabs linked to the real file: Ctrl+S saves back, encoding and line endings stay as they were
+- Bold, colors, tables and images also in `.txt` tabs; the file itself gets only the text, with a warning first
 - Import `.txt` and `.md` files by dropping them on the window, export to Markdown or plain text
 - Ctrl+D duplicates a line, Ctrl+Shift+↑/↓ moves it; copied lists keep their numbering in chats
 - Copy as text only, or copy with images (Ctrl+Shift+C) to paste into chats, e-mail or Word
@@ -40,7 +42,7 @@ A small, fast, offline notebook for project notes on Windows and Android: the fe
 - Receives text, links and images sent from the Brauzer browser (phone or PC) into a "Brauzer" note
 - Android app with PC ⇄ phone sync over Wi-Fi: scan a QR code, confirm the number, choose both ways, phone → PC or PC → phone; sent text stays marked so nothing is sent twice; compact toolbar made for narrow screens
 - Autosave, automatic backups, no account, no cloud, no tracking
-- Tells you once when a new version is out; Latvian, English and Russian
+- Updates itself: downloads in the background, then asks to restart; Latvian, English and Russian
 
 [![Download](https://img.shields.io/github/v/release/Jazekss/NotePlus?label=Download&style=for-the-badge&color=8b6cd1)](https://github.com/Jazekss/NotePlus/releases/latest)
 
