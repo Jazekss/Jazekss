@@ -75,6 +75,7 @@ A small, private browser for Android and Windows that does a little more than it
 - URLguard built in on Windows: warns about scam links and fake login pages
 - Stream to TV on Windows (Google TV / Chromecast): videos from the page or files from the PC go through Brauzer with the page's cookies, so they play where normal casting stutters; remote with pause, seek and volume, and a cast button right on the video
 - Sound and video per tab: volume up to 600 % without distortion, equalizer and cinema mode; clean links without tracking parameters and dark mode for any page
+- Converter on Windows: right-click an image, video or audio on a page and save it as JPG, PNG, WebP, ICO, PDF… or MP4, MP3, M4A, WAV, FLAC – with quality, size and trimming, all on your computer
 - File tools: checksums and a one-click metadata cleaner for photos (GPS, camera) and Office files (author, company)
 - Translator: translate the whole page or selected text; per-site controls in the address bar for the ad blocker and cookie notices, and a compact list of all sites
 - Updates install right in the app – on Windows silently with a restart (tabs stay, no reinstall), on Android without APK hunting in the notifications
