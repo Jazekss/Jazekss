@@ -60,7 +60,8 @@ Shows where your disk space went.
 A fast, private file manager for Android, with a Windows companion app for moving files between your phone and PC.
 
 - Browse, search, recycle bin and an encrypted vault (PIN and fingerprint)
-- Files sorted by category, plus a cleaner for app caches and leftover junk
+- Storage analyzer, files sorted by category, and a cleaner for app caches and leftover junk
+- Share files with other apps, over Bluetooth or straight to your PC
 - See your installed apps with size and last use, and uninstall several at once
 - Real thumbnails, built-in image, video and audio viewers, ZIP, 7z and RAR
 - Pair your phone with your PC once; they reconnect on their own whenever Nova is open
