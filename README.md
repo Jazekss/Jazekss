@@ -13,6 +13,7 @@ A fast, free and fully customizable replacement for File Explorer on Windows 10 
 
 - Tabs, split view and a breadcrumb address bar; inside a project the tab shows the project's logo
 - Quick view (Space) and an image viewer, including HEIC and AVIF
+- Word, Excel and PowerPoint files (also old .doc / .xls / .ppt), OpenDocument and RTF shown right in the side panel – no Office needed
 - Archives open like folders; files are extracted only when you drop them, locked archives ask for their password (a wrong one is said at once, "don't ask again while open" optional, eye to see what you type)
 - Build every right-click menu yourself by drag and drop, or fill them all in one click with the programs found on your PC
 - Send pictures and texts straight to AniSprite and Note+
