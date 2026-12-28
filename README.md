@@ -71,7 +71,7 @@ A fast, private file manager for Android, with a Windows companion app for movin
 [![Download](https://img.shields.io/github/v/release/Jazekss/Nova-FileManager?label=Download&style=for-the-badge&color=3d5afe)](https://github.com/Jazekss/Nova-FileManager/releases/latest)
 
 ### <img src="https://raw.githubusercontent.com/Jazekss/Brauzer/main/_materials/Brauzer.svg" width="22" alt=""> [Brauzer](https://github.com/Jazekss/Brauzer)
-A small, private browser for Android and Windows that does a little more than it shows. No account, no tracking; the Android APK is under 1 MB and the Windows app comes with an installer (or as a single portable .exe).
+A small, private browser for Android and Windows that does a little more than it shows. No account, no tracking; the Android APK is only 2 MB and the Windows app comes with an installer (or as a single portable .exe).
 
 - Tabs with previews, colour groups and drag & drop; bookmarks bar with overflow menu, drag to reorder and custom icons for folders and bookmarks (own SVG or simpleicons.org)
 - End-to-end encrypted sync of bookmarks, passwords, open tabs and history (with a device filter) between phone and PC, paired with a QR code; saved passwords are offered across the same site (www., m.)
@@ -88,7 +88,9 @@ A small, private browser for Android and Windows that does a little more than it
 - Lean and text-only modes for slow internet, data usage per site and a monthly mobile-data limit
 - [Extension store](https://jkdizains.lv/apps/brauzer/extensions/) with one-click install (JSON & code formatter, color picker with eyedropper, font inspector, page storage editor, form filler for 10 countries, page designer with your own CSS/JS per site); downloaded .zip/.crx extensions can be added with a clear confirmation, simple one-colour extension icons (colourful ones optional), a softly glowing update button, and 10 languages including Ukrainian
 - Screen sizes view (phone, tablet, laptop, monitor – or side by side) and seven light/dark layout themes, including «Cut-out» with the active tab set into the window edge, plus a theme colour editor
-- Quick links on the new tab and import of bookmarks, history, passwords and quick links from Chrome, Brave, Edge, Opera and Firefox right at setup; hold-to-delete buttons instead of confirmations; extensions from the Chrome Web Store; download progress right under the menu button; light on older PCs (YouTube in H.264 that the graphics card decodes)
+- New tab page on phone and PC: weather, most used links, tasks, a random wheel, timer, Spotify / SoundCloud playlists playing in the background and news about your own topics – no account
+- Site permissions (allow, only this time, block) in a panel in the address bar
+- Import of bookmarks, history, passwords and quick links from Chrome, Brave, Edge, Opera and Firefox right at setup; hold-to-delete buttons instead of confirmations; extensions from the Chrome Web Store; download progress right under the menu button; light on older PCs (YouTube in H.264 that the graphics card decodes)
 
 [![Download](https://img.shields.io/github/v/release/Jazekss/Brauzer?label=Download&style=for-the-badge&color=0f9d8a)](https://github.com/Jazekss/Brauzer/releases/latest) [![Extensions](https://img.shields.io/badge/Extension-Store-6e40c9?style=for-the-badge)](https://jkdizains.lv/apps/brauzer/extensions/)
 
