@@ -73,9 +73,9 @@ A fast, private file manager for Android, with a Windows companion app for movin
 ### <img src="https://raw.githubusercontent.com/Jazekss/Brauzer/main/_materials/Brauzer.svg" width="22" alt=""> [Brauzer](https://github.com/Jazekss/Brauzer)
 A small, private browser for Android and Windows that does a little more than it shows. No account, no tracking; the Android APK is only 2 MB and the Windows app comes with an installer (or as a single portable .exe).
 
-- Tabs with previews, colour groups and drag & drop; bookmarks bar with overflow menu, drag to reorder and custom icons for folders and bookmarks (own SVG or simpleicons.org)
+- Tabs with previews, colour groups and drag & drop; bookmarks bar with overflow menu, drag to reorder and custom icons for folders and bookmarks (own SVG or simpleicons.org); the same bookmark folders on the phone
 - End-to-end encrypted sync of bookmarks, passwords, open tabs and history (with a device filter) between phone and PC, paired with a QR code; saved passwords are offered across the same site (www., m.)
-- Built-in ad and tracker blocker, element hider, pop-up closer and a cookie-notice closer that rejects (or accepts when there is no choice) – age checks are never touched
+- Built-in ad and tracker blocker, element hider, pop-up closer and automatic acceptance of cookie notices (rejecting is an option on Windows) – age checks are never touched
 - Video download: on Windows a YouTube button next to Like/Dislike – any quality into one MP4, or MP3 for music; media and HLS files directly, other sites through download services
 - URLguard built in on Windows: warns about scam links and fake login pages
 - Stream to TV on Windows (Google TV / Chromecast): videos from the page or files from the PC go through Brauzer with the page's cookies, so they play where normal casting stutters; remote with pause, seek and volume, and a cast button right on the video
