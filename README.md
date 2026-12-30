@@ -55,8 +55,9 @@ Shows where your disk space went.
 - Works out which program or game owns each folder
 - Uninstalls apps cleanly, with no leftovers
 - Moves big folders to another drive without breaking anything
+- Updates itself in the background and only asks for a restart
 
-[![Repository](https://img.shields.io/badge/Open-Repository-6e40c9?style=for-the-badge&logo=github)](https://github.com/Jazekss/DataFilesMagic)
+[![Download](https://img.shields.io/github/v/release/Jazekss/DataFilesMagic?label=Download&style=for-the-badge&color=7c5cff)](https://github.com/Jazekss/DataFilesMagic/releases/latest)
 
 ### <img src="https://raw.githubusercontent.com/Jazekss/Nova-FileManager/main/newIconNova.svg" width="22" alt=""> [Nova File Manager](https://github.com/Jazekss/Nova-FileManager)
 A fast, private file manager for Android, with a Windows companion app for moving files between your phone and PC.
